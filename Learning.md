@@ -7,7 +7,7 @@
 ## Learning Modules
 * Legend
 
-| Category | Topic | Estimated Time to Complete | Documentation | Video |
+| Category | Topic | Estimated Time to Complete | Documentation | Media |
 |----------|----------|----------|----------|----------|
 | Row 1    |   |    |   |   |
 | Row 2    |   |    |   |   |
