@@ -14,8 +14,18 @@
 | Overview    | Navigating LME's Github Repositories  |    |   | _coming soon_  |
 | Installation    | Installation Prerequisites  |    |   |   |
 | Installation   | Deploying LME (Ubuntu 22.04)  |    |   | [Logging Made Easy (LME) 2.0 Installation](https://www.youtube.com/watch?v=LKD8sw6VuPw&list=PL-BF3N9rHBLKzpxvPtv_H51WkvzP-gLcB)  |
-| Row 6    |   |    |   |   |
-| Row 7    |   |    |   |   |
-| Row 8    |   |    |   |   |
-| Row 9    |   |    |   |   |
-| Row 10   |   |    |   |   |
+| Installation    |Deploying LME in the Cloud   |    | [Logging Made Easy in the cloud](https://github.com/cisagov/LME/blob/main/docs/markdown/logging-guidance/cloud.md)  |   |
+| Agents    | Deploying Elastic and Wazuh Agents  |    |  [Elastic Agent Management](https://github.com/cisagov/LME/blob/main/docs/markdown/agents/elastic-agent-management.md) [Wazuh Agent Management](https://github.com/cisagov/LME/blob/main/docs/markdown/agents/wazuh-agent-management.md)  |   |
+| Agents    | Verifying Agent Health  |    |   |   |
+| Interface and Usage    | Navigating the LME UI |    |   |   |
+|    |   |    |   |   |
+|    |   |    |   |   |
+|    |   |    |   |   |
+|    |   |    |   |   |
+|    |   |    |   |   |
+|    |   |    |   |   |
+|    |   |    |   |   |
+|    |   |    |   |   |
+|    |   |    |   |   |
+|    |   |    |   |   |
+
