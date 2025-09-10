@@ -7,11 +7,11 @@
 ## Learning Modules
 * Legend
 
-| Category | Topic | Estimated Time to Complete | Documentation | Media |
-|----------|----------|----------|----------|----------|
-| Overview| Using Github  |    | [Getting Started with your GitHub account - GitHub Docs](https://url.us.m.mimecastprotect.com/s/Th-6C2kqKxsA708ECnfKf5q7nJ?domain=urldefense.us), [About discussions - GitHub Docs](https://url.us.m.mimecastprotect.com/s/IEuZC31rLQuVZW2RTqhjfQXttL?domain=urldefense.us), [Tracking your work with issues - GitHub Docs](https://url.us.m.mimecastprotect.com/s/MgcWC4xvMQuGrRl7HBiJf4bskL?domain=urldefense.us)  | [Using GitHub](https://url.us.m.mimecastprotect.com/s/UcniC5ywNQFOAw6Wi2s3fkLn2g?domain=urldefense.us)  |
-| Overview| Introduction to LME  |    |   | [CISA’s Logging Made Easy (LME)](https://www.youtube.com/watch?v=AZFV6ZOLg7s&list=PL-BF3N9rHBLKzpxvPtv_H51WkvzP-gLcB&index=2)  |
-| Overview| Navigating LME's GitHub Repositories  |    |   | _coming soon_  |
+| Category | Topic | Documentation | Media |
+|----------|----------|----------|----------|
+| Overview| Using Github  | [Getting Started with your GitHub account - GitHub Docs](https://url.us.m.mimecastprotect.com/s/Th-6C2kqKxsA708ECnfKf5q7nJ?domain=urldefense.us), [About discussions - GitHub Docs](https://url.us.m.mimecastprotect.com/s/IEuZC31rLQuVZW2RTqhjfQXttL?domain=urldefense.us), [Tracking your work with issues - GitHub Docs](https://url.us.m.mimecastprotect.com/s/MgcWC4xvMQuGrRl7HBiJf4bskL?domain=urldefense.us)  | [Using GitHub](https://url.us.m.mimecastprotect.com/s/UcniC5ywNQFOAw6Wi2s3fkLn2g?domain=urldefense.us)  |
+| Overview| Introduction to LME   | [CISA’s Logging Made Easy (LME)](https://www.youtube.com/watch?v=AZFV6ZOLg7s&list=PL-BF3N9rHBLKzpxvPtv_H51WkvzP-gLcB&index=2)  |
+| Overview| Navigating LME's GitHub Repositories  |      | _coming soon_  |
 | Installation| Installation Prerequisites  |    |   |   |
 | Installation| Deploying LME (Ubuntu 22.04)  |    |   | [Logging Made Easy (LME) 2.0 Installation](https://www.youtube.com/watch?v=LKD8sw6VuPw&list=PL-BF3N9rHBLKzpxvPtv_H51WkvzP-gLcB)  |
 | Installation    |Deploying LME in the Cloud   |    | [Logging Made Easy in the cloud](https://github.com/cisagov/LME/blob/main/docs/markdown/logging-guidance/cloud.md)  |   |
