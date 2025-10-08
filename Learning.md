@@ -23,10 +23,10 @@ Welcome to Logging Made Easy (LME), a centralized resource designed to simplify 
 |  Log Management  | Understanding Indices & Storage  |  * [Retention Settings](https://cisagov.github.io/lme-docs/docs/markdown/logging-guidance/retention/), * [Filtering Logs in LME Cloud](https://cisagov.github.io/lme-docs/docs/markdown/logging-guidance/filtering/), * [Syslog Forwarding](https://cisagov.github.io/lme-docs/docs/markdown/logging-guidance/syslog-forwarding/), * [Backing Up LME Logs](https://cisagov.github.io/lme-docs/docs/markdown/maintenance/backups/)  |   |   |
 |  Log Management  | Configuring ILM Policies  | * [Elasticsearch Index Lifecycle Management](https://cisagov.github.io/lme-docs/docs/markdown/maintenance/index-management/), * [Index Lifecycle Management](https://cisagov.github.io/lme-docs/docs/markdown/maintenance/index-management/) |  |   |
 |  Detection & Alerting  | Introduction to Detection Rules  |    |   |   |
-|  Detection & Alerting  |  Tuning & Creating Rules |    | [Elast Alert Rule Writing](https://url.us.m.mimecastprotect.com/s/7DkoCyPALoIEYALyS5HGfxzyS4?domain=github.com)  |   |
-| Detection & Alerting   | Investigating Alerts  |    |   | [Analysis Demo](https://url.us.m.mimecastprotect.com/s/Ohb_Czp4MvuvKO4mSvIZf9rq0N?domain=ociocisa.sharepoint.com)  |
-| Notifications   | Configuring ElastAlert Notifications  |    | [Elast Alert Rule Writing](https://url.us.m.mimecastprotect.com/s/7DkoCyPALoIEYALyS5HGfxzyS4?domain=github.com)  |   |
+|  Detection & Alerting  |  Tuning & Creating Rules |  [Elast Alert Rule Writing](https://cisagov.github.io/lme-docs/docs/markdown/maintenance/elastalert-rules/)  |   |   |
+| Detection & Alerting   | Investigating Alerts  |    |[Analysis Demo](https://url.us.m.mimecastprotect.com/s/Ohb_Czp4MvuvKO4mSvIZf9rq0N?domain=ociocisa.sharepoint.com)  |   |
+| Notifications   | Configuring ElastAlert Notifications  | [Elast Alert Rule Writing](https://cisagov.github.io/lme-docs/docs/markdown/maintenance/elastalert-rules/)   |  |   |
 | Operations & Maintenance   | Maintaining LME  |    |   |   |
-| Operations & Maintenance   | Managing Access & Permissions  |    |   |   |
-|Operations & Maintenance    |  Scaling & Resource Planning |    |   |   |
+| Operations & Maintenance   | Managing Access & Permissions  |    |   |   
+|Operations & Maintenance    |  Scaling & Resource Planning |    |   |   
 |    |   |    |   |   |
